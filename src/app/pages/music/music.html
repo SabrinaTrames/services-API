@@ -1,0 +1,50 @@
+<div class="container">
+
+  <div class="descricao">
+
+    <h1>Music Search 🎵</h1>
+
+    <p>
+      Este sistema utiliza a API pública <strong>TheAudioDB</strong>
+      para buscar informações sobre músicas, artistas e álbuns.
+    </p>
+
+  </div>
+
+  <div class="busca">
+
+    <input
+      type="text"
+      [(ngModel)]="pesquisa"
+      placeholder="Digite música ou artista"
+      (keydown.enter)="buscarMusicas()"
+    >
+
+    <button
+      type="button"
+      (click)="buscarMusicas()"
+    >
+      Buscar
+    </button>
+
+  </div>
+
+  <div class="cards">
+
+    <div class="card" *ngFor="let musica of musicas">
+
+      <img [src]="musica.artworkUrl100">
+
+      <h3>{{ musica.trackName }}</h3>
+
+      <p>{{ musica.artistName }}</p>
+
+      <audio controls *ngIf="musica.previewUrl">
+        <source [src]="musica.previewUrl">
+      </audio>
+
+    </div>
+
+  </div>
+
+</div>

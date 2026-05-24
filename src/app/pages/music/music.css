@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #728ab7, #3b6ab9);
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 40px;
+}
+
+.descricao {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.busca {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.busca input {
+  width: 300px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+}
+
+.busca button {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #b5da3b;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.busca button:hover {
+  background: #a5cc23;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 18px;
+}
+
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
