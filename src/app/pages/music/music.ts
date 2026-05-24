@@ -33,7 +33,6 @@ export class MusicComponent {
 
       this.musicas = dados.results;
 
-      // 👇 força atualização da tela
       this.cdr.detectChanges();
 
     })
